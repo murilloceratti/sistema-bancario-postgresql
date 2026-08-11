@@ -95,7 +95,3 @@ Sistema bancário via terminal desenvolvido em **Python** com persistência em *
 ## 📚 O que aprendi
 
 Esse foi meu primeiro projeto utilizando um banco de dados relacional de verdade. Aprendi na prática sobre modelagem de tabelas, queries parametrizadas (proteção contra SQL Injection), hash seguro de senhas e organização de um projeto Python em múltiplos módulos.
-
-## 📄 Licença
-
-Este projeto é livre para fins de estudo.
