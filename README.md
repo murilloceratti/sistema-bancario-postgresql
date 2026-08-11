@@ -60,9 +60,6 @@ Sistema bancário via terminal desenvolvido em **Python** com persistência em *
 4. Configure as variáveis de ambiente
    
    Preencha o `.env` com as suas credenciais do PostgreSQL:
-   ```bash
-   cp .env.example .env
-   ```
 
 5. Rode o projeto
    ```bash
