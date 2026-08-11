@@ -85,8 +85,6 @@ Sistema bancário via terminal desenvolvido em **Python** com persistência em *
 
 - [ ] Interface web (Flask/Django)
 - [ ] Testes automatizados
-- [ ] Uso de `NUMERIC` no lugar de `REAL` para valores monetários
-- [ ] Suporte multiplataforma no limpar de tela (atualmente usa `cls`, específico do Windows)
 - [ ] Separação mais clara entre camada de dados e camada de interface
 
 ## 📚 O que aprendi
