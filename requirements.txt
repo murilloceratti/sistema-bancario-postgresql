@@ -1,0 +1,4 @@
+psycopg[binary]
+colorama
+argon2-cffi
+python-dotenv
