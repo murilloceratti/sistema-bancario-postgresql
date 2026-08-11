@@ -41,8 +41,8 @@ Sistema bancário via terminal desenvolvido em **Python** com persistência em *
 
 1. Clone o repositório
    ```bash
-   git clone https://github.com/seu-usuario/seu-repositorio.git
-   cd seu-repositorio
+   git clone https://github.com/murilloceratti/sistema-bancario-postgresql
+   cd sistema-bancario-postgresql
    ```
 
 2. Crie um ambiente virtual (opcional, mas recomendado)
